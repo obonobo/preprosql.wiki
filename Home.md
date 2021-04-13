@@ -7,14 +7,16 @@ Download the `363-scripts.zip` to get the whole package (the Go preprocessing CL
 There is a tool called `prepro`:
 
 ```plaintext
-sql-prepro: Convert TSV (default) and CSV files to SQL insert statements
+preprosql: Convert TSV (default) and CSV files to SQL insert statements
 
-USAGE: prepro [OPTIONS] <table-name-1>:<file-1> <table-name-2>:<file-2> ...
+USAGE: preprosql [OPTIONS] <table-name-1>:<file-1> <table-name-2>:<file-2> ...
 
 OPTIONS:
 
   -out string
     	Output directory for processed files, use '--' to output to STDOUT
+  -version
+    	Outputs the program version and then exits
 ```
 
 So let's say you have a `actors.tsv` file, you can do:
