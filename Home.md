@@ -1,6 +1,6 @@
 # How-To (SOEN-363)
 
-Check out the latest release: https://github.com/obonobo/sql-prepro/releases/tag/latest
+Check out the latest release: https://github.com/obonobo/preprosql/releases/tag/latest
 
 Download the `363-scripts.zip` to get the whole package (the Go preprocessing CLI tool + the docker and sql scripts).
 
